@@ -1,0 +1,10 @@
+config/lab.psd1
+artifacts/
+.qa/
+*.log
+*.clixml
+*.cer
+*.pfx
+.env
+.DS_Store
+Thumbs.db
